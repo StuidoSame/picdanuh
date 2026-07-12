@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "단어장",
+    "slug": "daneojang",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.picdanuh.daneojang",
+      "infoPlist": {
+        "NSCameraUsageDescription": "단어와 뜻이 적힌 사진을 촬영하기 위해 카메라 접근이 필요해요.",
+        "NSPhotoLibraryUsageDescription": "단어와 뜻이 적힌 사진을 불러오기 위해 사진 접근이 필요해요."
+      }
+    },
+    "plugins": ["expo-camera", "expo-image-picker", "expo-document-picker"]
+  }
+}
